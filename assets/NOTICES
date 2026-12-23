@@ -929,6 +929,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 --------------------------------------------------------------------------------
 async
+cli_util
 collection
 stream_channel
 typed_data
@@ -1338,6 +1339,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 --------------------------------------------------------------------------------
 characters
+ffi
 
 Copyright 2019, the Dart project authors. 
 
@@ -4828,7 +4830,6 @@ url_launcher_linux
 url_launcher_macos
 url_launcher_platform_interface
 url_launcher_windows
-vector_graphics_codec
 
 Copyright 2013 The Flutter Authors. All rights reserved.
 
@@ -23563,6 +23564,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 listen
 url_launcher
 vector_graphics
+vector_graphics_codec
 vector_graphics_compiler
 vector_math
 
